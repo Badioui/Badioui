@@ -25,7 +25,7 @@ Hi, I'm **Asmaa** 👋 a final-year **Computer Engineering** student at **ENSA O
 
 I build **full-stack web and mobile apps** and I love making AI **useful and reliable** inside real products: LLM calls checked in code, RAG retrieval, and a safe fallback when the model gets it wrong.
 
-- 💼 **Part-time Full-Stack Developer** at **IBHAR NETWORK** — my PFA internship turned into a paid role
+
 - 🤖 Building **RAG pipelines** and **LLM features** that ship to production
 - 🐳 Shipping with **Docker** and **GitHub Actions**
 - 🌷 **Open to a PFE internship** from **February 2027** (4–6 months)
